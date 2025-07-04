@@ -1,3 +1,23 @@
+[project]
+name = "footstepsnet_envs"
+version = "0.1.0"
+description = "Fooststeps net"
+dependencies = [
+    "gymnasium>=0.29.1,<1.1.0",
+    "numpy>=1.20.0",
+    "stable_baselines3 @ https://github.com/Gregwar/stable-baselines3.git",
+    "rl_zoo3 @ https://github.com/Gregwar/rl-baselines3-zoo.git",
+    "sb3-contrib>=2.1.0",
+    "mujoco>=3.1.5",
+    "sbx-rl>=0.17.0",
+    "jax[cuda12]",
+    "wandb",
+    "tensorboard",
+    "pygame>=2.6.1",
+    "onnx>=1.18.0",
+]
+requires-python = "==3.12.*"
+
 [tool.ruff]
 # Same as Black.
 line-length = 127
